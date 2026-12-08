@@ -18,8 +18,109 @@
 
 // This is the basic idea of encapsulation.
 
+//#How to achieve Encapsulation in java
+//there are 2 primary steps
+//1.declare instance variable as private
+//2.provide public getter and setter methods to access or modify them in controll manner
 
 
-public class Encapsulation {
+//without encapsulation
+// class Student{
+//     String name;
+//     int age;
+// }
+// public class Encapsulation{
+//     public static void main(String[] args) {
+//         Student s=new Student();
+//         s.name="sarthak";
+//         s.age=-10;
+
+//         System.out.println(s.age);
+//     }
+// }
+
+//problem :Anyone with access to the public fiels can assign invalid value
+//there is no validation
+
+//WIth Encapsulation
+// class Student{
+//     private String name;
+//     private int age;
+
+//      public void setName(String name) {
+//         this.name = name;
+//     }
+//     public String getName(){
+//         return name;
+//     }
+//     //setter with validation
+//     public void setAge(int age){
+//         if(age>=18){
+//             this.age=age;
+//         }
+//         else{
+//             System.out.println("Invalid age");
+//         }
+//     }
+//     public int getAge(){
+//         return age;
+//     }
+// }
+// public class Encapsulation {
+//     public static void main(String[] args) {
     
+//     Student s=new Student();
+
+//     s.setName("Sathak");
+//     s.setAge(21);
+//     System.out.println(s.getName());
+//     System.out.println(s.getAge());
+
+//         s.setAge(-10);
+//     }
+    
+// }
+//Getter and Setter Methods
+//Getter is a method used to retrieve the value of private variable
+//Setter is a method used to update the value of a private varaible 
+
+//Real life example
+class Bank{
+    private int balance;
+
+    public  Bank(int balance){
+        if(balance>0)
+    this.balance=balance;
+   }
+    public int getBalance(){
+        return balance;
+    }
+
+    public void deposit(int amount){
+        if(amount>0){
+            balance+=amount;
+        }
+        else{
+            System.out.println("Invalid deposit");
+        }
+    }
+
+    public void withdraw(int amount){
+        if(amount>0 && amount<=balance){
+            balance-=amount;
+        }
+        else{
+            System.out.println("invalud withdrwal");
+        }
+    }
+}
+public class Encapsulation{
+    public static void main(String[] args) {
+        Bank b=new Bank(50000);
+        b.deposit(10000);
+
+        b.withdraw(5000);
+        System.out.println(b.getBalance());
+    }
+
 }
