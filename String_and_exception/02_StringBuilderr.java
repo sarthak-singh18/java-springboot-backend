@@ -1,16 +1,16 @@
 //StringBuilder is a predefined java class used to create mutable strings
 //unlike String,StringBuilder allows us to modify the same object without creating a new object for every modification
 
-public class StringBuilderr {
-    public static void main(String[] args) {
+// public class StringBuilderr {
+//     public static void main(String[] args) {
         
-        StringBuilder sb = new StringBuilder("Java");
+//         StringBuilder sb = new StringBuilder("Java");
 
-        sb.append(" Programming");
+//         sb.append(" Programming");
 
-        System.out.println(sb);
-    }
-}
+//         System.out.println(sb);
+//     }
+// }
 // Important StringBuilder methods
 // Method	Purpose
 // append()	Adds text at the end

@@ -1,7 +1,6 @@
 //What is String 
 //A string is a sequence of characters used to store text
 //in java string is a predefined class available in the java.lang package
-package String_and_exception;
 
 // public class StringDemo{
 //     public static void main(String[] args) {
@@ -37,18 +36,18 @@ package String_and_exception;
 //trim() remove leading//trailing spaces
 //isEmpty() check whether the lenght is zero
 
-public class StringDemo{
-    public static void main(String[] args) {
+// public class StringDemo{
+//     public static void main(String[] args) {
 
-        String name = "Sarthak Singh";
+//         String name = "Sarthak Singh";
 
-        System.out.println(name.length());
-        System.out.println(name.charAt(0));
-        System.out.println(name.toUpperCase());
-        System.out.println(name.substring(0, 7));
-        System.out.println(name.contains("Singh"));
-    }
-}
+//         System.out.println(name.length());
+//         System.out.println(name.charAt(0));
+//         System.out.println(name.toUpperCase());
+//         System.out.println(name.substring(0, 7));
+//         System.out.println(name.contains("Singh"));
+//     }
+// }
 
 //important interview concept 
 //unlinke c++ java string is an object
