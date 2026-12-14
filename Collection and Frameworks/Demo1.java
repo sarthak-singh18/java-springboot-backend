@@ -112,16 +112,16 @@ import java.util.*;
 // TreeMap	Sorts entries by key
 // Hashtable	Legacy synchronized Map
 
-// class Demo1{
-//     public static void main(String[] args) {
-//         Map<Integer,String> students= new HashMap<>();
-//          students.put(101, "Sarthak");
-//         students.put(102, "Ashish");
-//         students.put(103, "Arjun");
+class Demo1{
+    public static void main(String[] args) {
+        Map<Integer,String> students= new HashMap<>();
+         students.put(101, "Sarthak");
+        students.put(102, "Ashish");
+        students.put(103, "Arjun");
 
-//         System.out.println(students);
-//     }
-// }
+        System.out.println(students);
+    }
+}
 
 //Imporatn interview point
 //Map is part of the collections frameworks but map doesnt extend the collection interface
